@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest add avatar badge separator textarea progress command popover --yes)"
+    ]
+  }
+}
